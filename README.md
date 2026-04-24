@@ -1,2 +1,2 @@
-# python-package-template
-Python package template
+# my-python-package
+My Python Package
